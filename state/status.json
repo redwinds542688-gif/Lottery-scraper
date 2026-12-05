@@ -30,15 +30,15 @@
   },
   "fantasy5": {
     "fetching": false,
-    "updated_at": "2026-12-04 13:09:16",
-    "date": "2026-12-04",
-    "weekday": "五",
+    "updated_at": "2026-12-05 11:00:27",
+    "date": "2026-12-05",
+    "weekday": "六",
     "numbers": [
-      5,
-      8,
-      20,
-      21,
-      26
+      4,
+      7,
+      15,
+      24,
+      28
     ],
     "special": null
   },
