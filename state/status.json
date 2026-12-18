@@ -15,18 +15,18 @@
   },
   "lotto649": {
     "fetching": false,
-    "updated_at": "2026-12-17 21:21:03",
-    "date": "2026-12-15",
-    "weekday": "二",
+    "updated_at": "2026-12-18 21:00:33",
+    "date": "2026-12-18",
+    "weekday": "五",
     "numbers": [
-      3,
-      28,
-      31,
-      32,
-      45,
-      47
+      4,
+      8,
+      26,
+      40,
+      48,
+      49
     ],
-    "special": 12
+    "special": 1
   },
   "fantasy5": {
     "fetching": false,
