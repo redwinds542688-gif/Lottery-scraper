@@ -44,17 +44,17 @@
   },
   "marksix": {
     "fetching": false,
-    "updated_at": "2026-12-21 22:40:42",
-    "date": "2026-12-19",
-    "weekday": "六",
+    "updated_at": "2026-12-22 21:40:28",
+    "date": "2026-12-22",
+    "weekday": "二",
     "numbers": [
-      4,
-      18,
+      2,
       19,
-      38,
-      39,
+      25,
+      29,
+      33,
       42
     ],
-    "special": 17
+    "special": 15
   }
 }
