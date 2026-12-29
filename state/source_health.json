@@ -132,7 +132,7 @@
       "last_success_date": null
     },
     "lottery.hk": {
-      "first_fail_date": null,
+      "first_fail_date": "2026-12-29",
       "disabled": false,
       "last_success_date": "2026-12-29"
     },
@@ -157,9 +157,9 @@
       "last_success_date": null
     },
     "9800.com.tw": {
-      "first_fail_date": "2026-12-28",
+      "first_fail_date": null,
       "disabled": false,
-      "last_success_date": "2026-12-27"
+      "last_success_date": "2026-12-29"
     },
     "Google新聞搜尋": {
       "first_fail_date": "2026-08-26",
